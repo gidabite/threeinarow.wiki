@@ -1,7 +1,10 @@
 ### Итерация № 1
 1. Разработать класс Field
+
    Разработать класс Cell
+
    Реализовать алгоритм хода игрока.
+
 
    [Issue #6](https://github.com/gidabite/threeinarow/issues/6)
 
